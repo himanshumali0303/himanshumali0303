@@ -33,6 +33,7 @@ Currently learning React.js and improving my frontend skills by creating real-wo
 ## 📂 Featured Projects
 
 - 🏷️ Shoe Brand UI
+- 🎬 Movie Search App
 - 🛒 Store Website UI
 - 📞 Contact Form UI
 - 🔐 Login & Signup UI
