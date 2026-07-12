@@ -16,7 +16,7 @@ Currently learning React.js and improving my frontend skills by creating real-wo
 - 🌱 Currently learning **React.js** and modern frontend development.
 - 💻 Building real-world UI projects to improve my skills.
 - 🤝 Interested in working with teams and contributing to practical projects.
-- 🎯 Goal: Become a professional Frontend Developer.
+- 🎯 Goal: Become a professional Full stack  Developer.
 
 ---
 
