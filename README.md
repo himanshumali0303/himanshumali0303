@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">Hi 👋, I'm Himanshu Mali</h1>
 
 <h3 align="center">Full-Stack Developer | React.js | Python | Django</h3>
@@ -16,7 +15,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨💻 About Me
 
 - 🎓 Developer with a background in frontend development.
 - 💻 Interested in building full-stack web applications.
@@ -116,4 +115,3 @@ A simple notes management application.
   <br/>
   Thanks for visiting my GitHub profile!
 </p>
-```
