@@ -1,74 +1,119 @@
+```markdown
+<h1 align="center">Hi 👋, I'm Himanshu Mali</h1>
+
+<h3 align="center">Full-Stack Developer | React.js | Python | Django</h3>
+
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hi+I'm+Himanshu+Mali;Frontend+Developer;React.js+Developer;UI+Designer;Always+Learning+New+Things" />
+  Building responsive frontend interfaces and learning to develop
+  complete web applications with modern backend technologies.
+</p>
+
+<p align="center">
+  <a href="https://github.com/himanshumali0303">
+    <img src="https://komarev.com/ghpvc/?username=himanshumali0303&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
 </p>
 
 ---
 
-<p align="center">
-I enjoy building clean, responsive, and user-friendly web applications.
-Currently learning React.js and improving my frontend skills by creating real-world projects.
+## 👨‍💻 About Me
+
+- 🎓 Developer with a background in frontend development.
+- 💻 Interested in building full-stack web applications.
+- ⚛️ Working with React.js and JavaScript for frontend development.
+- 🐍 Learning Python, Django and Django REST Framework.
+- 🔗 Understanding REST APIs and frontend-backend integration.
+- 🛠️ Practicing CRUD operations, authentication and database management.
+- 🎯 Looking for a Full-Stack Developer Internship or Entry-Level Opportunity.
+- 🌱 Always learning and improving my development skills.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
+</p>
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django" />
+</p>
+
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,postman,figma" />
 </p>
 
 ---
 
-## 🙎🏻‍♂️ About Me
+## 🚀 Featured Projects
 
-- 🌱 Currently learning **React.js** and modern frontend development.
-- 💻 Building real-world UI projects to improve my skills.
-- 🤝 Interested in working with teams and contributing to practical projects.
-- 🎯 Goal: Become a professional Full stack  Developer.
+### 1. Job Tracker
+A web application for managing and tracking job applications.
+
+- Developed REST APIs using Django REST Framework.
+- Implemented CRUD operations for job applications.
+- Practiced JWT-based authentication.
+- Worked with serializers, models and API endpoints.
+
+**Tech:** React.js, Python, Django REST Framework, SQLite
+
+### 2. StyleMyLook
+A men's grooming recommendation web application.
+
+- Built a responsive React.js interface.
+- Working with face-shape-based hairstyle recommendations.
+- Integrating frontend features with Django backend.
+- Exploring user authentication and premium features.
+
+**Tech:** React.js, JavaScript, Python, Django
+
+### 3. QuickNotes
+A simple notes management application.
+
+- Implemented notes CRUD functionality.
+- Connected React frontend with Django REST APIs.
+- Practiced API requests using Axios.
+- Worked with application state and database operations.
+
+**Tech:** React.js, Python, Django REST Framework
 
 ---
 
-## 🚀 Tech Stack
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=himanshumali0303&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=himanshumali0303&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshumali0303&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
 
 <p align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,git,github,vscode,figma" />
-
+  <a href="https://www.linkedin.com/in/himanshu-mali-11a0402b3/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:himanshumali0303@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/himanshumali0303">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
-
----
-
-## 📂 Featured Projects
-
-- 🏷️ Shoe Brand UI
-- 🎬 Movie Search App
-- 🛒 Store Website UI
-- 📞 Contact Form UI
-- 🔐 Login & Signup UI
-- 💼 Portfolio Website *(Coming Soon)*
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=himanshumali0303&show_icons=true&theme=tokyonight" />
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=himanshumali0303&theme=tokyonight" />
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshumali0303&layout=compact&theme=tokyonight" />
-
-</p>
-
----
-
-## 📫 Connect With Me
-
-- 📧 Email: himanshumali0303@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/himanshu-mali-11a0402b3/
-- 🌐 Portfolio: https://github.com/himanshumali0303
 
 ---
 
 <p align="center">
-
-⭐ Thanks for visiting my profile!
-
+  <b>💡 Learn. Build. Improve. Repeat.</b>
+  <br/>
+  Thanks for visiting my GitHub profile!
 </p>
+```
